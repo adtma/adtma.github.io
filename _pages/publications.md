@@ -8,7 +8,7 @@ author_profile: true
 
 **Peer-reviewed Publications**
 
-6) Li, K., Ma, A., Hu, X., Lu, C., ***Adiatma, Y.D.***, Li, L., Koeshidayatullah, A., Zhange, H., Yang, D., Li, Z., 2026. Diagenetic Fluid Overprinting of Micrite Stable Isotopes: Implications for Paleo-Elevation Reconstruction. *Geochimica et Cosmochimica Acta*. [link](https://doi.org/10.1016/j.gca.2026.09.026) [pdf](https://www.adtma.pw/assets/pdfs/papers/Li_etal_2026.pdf)
+6) Li, K., Ma, A., Hu, X., Lu, C., ***Adiatma, Y.D.***, Li, L., Koeshidayatullah, A., Zhange, H., Yang, D., Li, Z., 2026. Diagenetic Fluid Overprinting of Micrite Stable Isotopes: Implications for Paleo-Elevation Reconstruction. *Geochimica et Cosmochimica Acta* 432, 315–328. [link](https://doi.org/10.1016/j.gca.2026.09.026) [pdf](https://www.adtma.pw/assets/pdfs/papers/Li_etal_2026.pdf)
 
 5) ***Adiatma, Y.D.***, Saltzman, M.R., Liu, X-M., Wang, X-K., Edwards, C.T., 2024. Lithium isotope stratigraphy and Ordovician weathering. *Earth and Planetary Science Letters* 647. 119030. [link](https://doi.org/10.1016/j.epsl.2024.119030) [pdf](https://www.adtma.pw/assets/pdfs/papers/Adiatma_etal_2024b.pdf)
 

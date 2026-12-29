@@ -8,7 +8,7 @@ author_profile: true
 
 **Peer-reviewed Publications**
 
-7) Adiatma, Y.D., Lindskog, A., Fravel, M.S., Crissey, J.T., Schwartz, M., White, G.A., Ahlberg, P., Reid, R.E.B., Lyons, T.W., Kozik, N.P., Gill, B.C., Owens, J.D., Young, S.A., 2027. Oscillatory paleoredox conditions in early Paleozoic oceans. *Earth and Planetary Science Letters* 701, 120561. [link](https://doi.org/10.1016/j.epsl.2026.120561) [pdf](https://www.adtma.pw/assets/pdfs/papers/Adiatma_etal_2027a.pdf)
+7) ***Adiatma, Y.D.***, Lindskog, A., Fravel, M.S., Crissey, J.T., Schwartz, M., White, G.A., Ahlberg, P., Reid, R.E.B., Lyons, T.W., Kozik, N.P., Gill, B.C., Owens, J.D., Young, S.A., 2027. Oscillatory paleoredox conditions in early Paleozoic oceans. *Earth and Planetary Science Letters* 701, 120561. [link](https://doi.org/10.1016/j.epsl.2026.120561) [pdf](https://www.adtma.pw/assets/pdfs/papers/Adiatma_etal_2027a.pdf)
 
 6) Li, K., Ma, A., Hu, X., Lu, C., ***Adiatma, Y.D.***, Li, L., Koeshidayatullah, A., Zhange, H., Yang, D., Li, Z., 2026. Diagenetic Fluid Overprinting of Micrite Stable Isotopes: Implications for Paleo-Elevation Reconstruction. *Geochimica et Cosmochimica Acta* 432, 315–328. [link](https://doi.org/10.1016/j.gca.2026.09.026) [pdf](https://www.adtma.pw/assets/pdfs/papers/Li_etal_2026.pdf)
 

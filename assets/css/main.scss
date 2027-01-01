@@ -54,3 +54,7 @@ search: false
     max-height: 200px;
   }
 }
+
+.hide-title #page-title {
+  display: none;
+}

@@ -1,11 +1,47 @@
 {% assign locale = include.locale | default: site.locale %}
-{% assign posts = include.posts | where_exp: "post", "post.hidden != true" %}
+{% assign pool = site.posts | where_exp: "post", "post.hidden != true" %}
+{% assign max_related = 3 %}
+{% assign tag_weight = 2 %}
+{% assign cat_weight = 1 %}
+
+{% comment %} Score every post by shared tags/categories; ties go to newer posts {% endcomment %}
+{% assign scored = "" | split: "" %}
+{% for post in pool %}
+  {% if post.id == page.id %}{% continue %}{% endif %}
+  {% assign score = 0 %}
+  {% for tag in post.tags %}
+    {% if page.tags contains tag %}{% assign score = score | plus: tag_weight %}{% endif %}
+  {% endfor %}
+  {% for cat in post.categories %}
+    {% if page.categories contains cat %}{% assign score = score | plus: cat_weight %}{% endif %}
+  {% endfor %}
+  {% if score > 0 %}
+    {% assign s = score | prepend: "000" | slice: -3, 3 %}
+    {% assign inv = 99999 | minus: forloop.index0 | prepend: "00000" | slice: -5, 5 %}
+    {% assign key = s | append: "|" | append: inv %}
+    {% assign scored = scored | push: key %}
+  {% endif %}
+{% endfor %}
+{% assign scored = scored | sort | reverse %}
+
 <div class="page__related">
   {% include before-related.html %}
   <h2 class="page__related-title">{{ site.data.ui-text[locale].related_label | default: "You May Also Enjoy" }}</h2>
   <div class="grid__wrapper">
-    {% for post in posts limit:3 %}
-      {% if post.id == page.id %}{% continue %}{% endif %}
+    {% assign shown = "" | split: "" %}
+    {% for key in scored limit: max_related %}
+      {% assign inv = key | split: "|" | last | plus: 0 %}
+      {% assign idx = 99999 | minus: inv %}
+      {% assign post = pool[idx] %}
+      {% assign shown = shown | push: post.id %}
+      {% include archive-single.html locale=locale type="grid" %}
+    {% endfor %}
+
+    {% comment %} Top up with recent posts if fewer than max_related matched {% endcomment %}
+    {% for post in pool %}
+      {% if shown.size >= max_related %}{% break %}{% endif %}
+      {% if post.id == page.id or shown contains post.id %}{% continue %}{% endif %}
+      {% assign shown = shown | push: post.id %}
       {% include archive-single.html locale=locale type="grid" %}
     {% endfor %}
   </div>

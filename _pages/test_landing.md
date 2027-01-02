@@ -5,10 +5,12 @@ header:
   overlay_filter: "0.3"
   overlay_image: /assets/images/headers/capitan-reef.jpg
 excerpt: >
-    __Postdoctoral Scholar__ <br />
-    <small>Dept. of Earth Ocean and Atmospheric Science</small> <br>
-    <small>National High Magnetic Field Laboratory</small> <br>
-    <small>Florida State University</small>
+    __Postdoctoral Scholar__
+    <small style="display: block; line-height: 1.2;">
+    Dept. of Earth, Ocean and Atmospheric Science<br>
+    National High Magnetic Field Laboratory<br>
+    Florida State University
+    </small>
 feature_row:
   - title: "Research"
     excerpt: "Early Paleozoic ocean redox, from trace metals and isotopes."

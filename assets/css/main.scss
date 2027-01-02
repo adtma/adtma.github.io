@@ -58,3 +58,9 @@ search: false
 .hide-title #page-title {
   display: none;
 }
+
+/* Osano: hide Targeted Advertising and Personalization */
+.osano-cm-list-item:has([data-category="MARKETING"]),
+.osano-cm-list-item:has([data-category="PERSONALIZATION"]) {
+  display: none !important;
+}

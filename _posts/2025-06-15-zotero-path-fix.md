@@ -6,8 +6,8 @@ categories:
 tags:
   - zotero
   - python
-  - Zotfile
-  - Zotmoov
+  - zotfile
+  - zotmoov
 ---
 One of the best decisions I made during grad school was learning to use Zotero early in my Master's program. This game-changing application has saved me hours, probably days, of time organizing bibliographies for my papers. Zotero will always be the first application I install on any new computer or laptop. I first discovered it through [one of my professors](https://dasaptaerwin.notion.site/DASAPTA-ERWIN-SHORT-BIO-600a09a192c344609d685064ad014674).
 

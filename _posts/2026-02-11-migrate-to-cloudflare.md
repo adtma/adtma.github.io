@@ -6,7 +6,7 @@ header:
 categories:
   - blog
 tags:
-  - DNS
+  - dns
   - cloudflare
 ---
 I bought my domain name from now-deceased Google domain service. Eversince Google terminated the service I had been wanting to move my domain name server (the phonebook where internet users match url addresses with ip addresses) to a different service. 

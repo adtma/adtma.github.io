@@ -4,7 +4,7 @@ date: 2025-12-10
 categories:
   - blog
 tags:
-  - cGenie
+  - cgenie
   - hpc
 ---
 
